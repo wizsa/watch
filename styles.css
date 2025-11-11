@@ -1,0 +1,30 @@
+*{
+    margin: 0;
+    font-family: monospace;
+}
+
+body{
+    background:url(https://thumbs.dreamstime.com/b/planet-earth-outer-space-focused-america-star-cluster-nebula-d-illustration-elements-image-furnished-nasa-97091176.jpg);
+    background-repeat: no-repeat;
+    background-position: center;
+    background-attachment: fixed;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+#container{
+    
+    padding: 30px;
+    width: 100%;
+    text-align: center;
+    backdrop-filter:blur(6px);
+}
+
+#clock{
+    color: rgb(255, 255, 255);
+    font-size: 80px;
+    font-weight: bold;
+}
